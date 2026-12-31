@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Oxford Blue Research Site</title>
-<meta name="description" content="Research homepage of Your Name, Your University.">
+<title>Tomáš Ondro | Research</title>
+<meta name="description" content="Research homepage of Tomáš Ondro, Mendel University in Brno and VSB - Technical University of Ostrava.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
@@ -17,9 +17,9 @@
 <aside class="side" aria-label="Profile">
   <div class="side-inner">
     <!-- Your photo: replace images/photo.jpg with your own (same file name). It is cropped to a circle. -->
-    <a class="portrait" href="index.html" aria-label="Home"><img src="images/photo.jpg" alt="Portrait of Your Name" width="800" height="800"></a>
+    <a class="portrait" href="index.html" aria-label="Home"><img src="images/photo.jpg" alt="Portrait of Tomáš Ondro" width="800" height="800"></a>
     <div class="who">
-      <a class="name" href="index.html">Your Name</a>
+      <a class="name" href="index.html">Tomáš Ondro</a>
 <ul class="uni" aria-label="Affiliations">
   <li>Mendel University in Brno</li>
   <li>VSB - Technical University of Ostrava</li>
@@ -43,12 +43,18 @@
     </header>
 
     <div class="topics">
-      <!-- Topic 1: edit the title, image (images/research-1.jpg) and note. Details live in research-1.html -->
+      <!-- Topic 1: HEDGEHOG. Edit the title, video and note. Details live in research-1.html -->
       <article class="topic">
-        <p class="label">Ongoing · since 2024</p>
-        <h2><a href="research-1.html">Title of your main research topic<span class="arrow" aria-hidden="true">→</span></a></h2>
-        <a class="topic-img" href="research-1.html" tabindex="-1" aria-hidden="true"><img src="images/research-1.jpg" alt="" width="1600" height="900"></a>
-        <p class="topic-note">Describe the topic in three or four sentences. Say what question you ask, how you study it and what you have found so far. Keep it readable for someone outside your field, since the details go on the topic page.</p>
+        <p class="label">Ongoing</p>
+        <h2><a href="research-1.html">Simulating the cosmic web<span class="arrow" aria-hidden="true">→</span></a></h2>
+        <!-- YouTube video: to show a different one, change the ID after /embed/ -->
+        <figure class="topic-fig">
+          <iframe class="video" src="https://www.youtube-nocookie.com/embed/K9G3SZjreLo?rel=0" title="Structure Formation Across Cosmic Time (video)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption>Gas density in a HEDGEHOG simulation as the cosmic web takes shape.</figcaption>
+        </figure>
+        <p class="topic-note">The early Universe was almost perfectly smooth. Over billions of years, gravity drew its matter into the cosmic web, a network of filaments and nodes where galaxies and galaxy clusters form.</p>
+        <p class="topic-note">I study this process with HEDGEHOG, a cosmological simulation code I develop. It follows dark matter and gas together in an expanding Universe. Comparing the results with observations shows where our models hold and where they fail.</p>
+        <a class="more" href="research-1.html">Read more about HEDGEHOG <span aria-hidden="true">→</span></a>
       </article>
 
       <!-- Topic 2: edit the title, image (images/research-2.jpg) and note. Details live in research-2.html -->
@@ -69,8 +75,8 @@
     </div>
 
     <footer class="foot">
-      <span>© 2026 Your Name</span>
-      <span>Last updated 28 October 2026</span>
+      <span>© 2026 Tomáš Ondro</span>
+      <span>Last updated 31 December 2026</span>
     </footer>
   </div>
 </main>

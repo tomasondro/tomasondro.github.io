@@ -92,12 +92,16 @@ a.name:hover{color:var(--side-accent)}
 .topic-img:hover img{transform:scale(1.02)}
 .topic-note{max-width:65ch}
 
+/* YouTube videos, in a home page frame or on a topic page */
+.video{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:3px;background:#000}
+.topic-fig{margin:0}
+
 /* Topic pages */
-.back{align-self:flex-start;font-size:.9375rem;font-weight:600;text-decoration:none}
-.back:hover{text-decoration:underline}
+.back,.more{align-self:flex-start;font-size:.9375rem;font-weight:600;text-decoration:none}
+.back:hover,.more:hover{text-decoration:underline}
 .hero-fig{margin:0;padding:14px;background:var(--frame);border:1px solid var(--frame-line);border-radius:4px}
 .hero-fig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:2px}
-.hero-fig figcaption{margin-top:12px;font-size:.875rem;line-height:1.5;color:var(--muted)}
+.hero-fig figcaption,.topic-fig figcaption{margin-top:12px;font-size:.875rem;line-height:1.5;color:var(--muted)}
 .hero-fig figcaption strong{color:var(--fg)}
 .facts{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;padding-block:4px}
 .facts dd{margin:4px 0 0;font-size:.9375rem;line-height:1.45}
